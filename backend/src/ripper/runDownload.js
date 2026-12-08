@@ -189,7 +189,7 @@ export async function runDownload(opts) {
     dlFlags.ffmpegLocation = ffmpegPath;
   }
   if (Boolean(noPlaylist)) dlFlags.noPlaylist = true;
-  if (!Boolean(noPlaylist) && limit > 0) dlFlags.maxDownloads = limit;
+  if (!Boolean(noPlaylist) && limit > 0) dlFlags.playlistEnd = limit;
 
   onLog('🚀 Lancement du téléchargement...');
   console.log('[yt-dlp] Flags:', JSON.stringify(dlFlags, null, 2));
